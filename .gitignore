@@ -1,0 +1,18 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+kaggle.json
+.kaggle/
+*.pkl
+.vscode/
+tmp/
+# catatan kerja internal, sengaja tidak dipublikasikan
+docs/00-problem-statement.md
+docs/01-formulation.md
+# perkakas pembangun dokumen, bukan bagian dari yang dikumpulkan
+docs/*.typ
+docs/build_docx.py
+docs/spec-local-search.docx
+docs/lr_kontur.png
