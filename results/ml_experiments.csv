@@ -1,0 +1,77 @@
+waktu,model,params,cv_mean,cv_std,threshold,lb_score,catatan
+2026-08-03T12:40:12,sendiri CART,"max_depth=None, min_samples_leaf=50",0.87288,0.00248,0.4311,,
+2026-08-03T12:40:33,"sendiri GD, tanpa bobot","LR lr=0.5, n_iter=2000",0.84344,0.00237,0.4015,,
+2026-08-03T12:40:53,"sendiri GD, class weight balanced","LR lr=0.5, n_iter=2000, class_weight=balanced",0.84404,0.00251,0.7360,,
+2026-08-03T12:41:13,"sendiri GD, L2 lambda=1e-4","LR lr=0.5, n_iter=2000, lambda_=0.0001",0.84344,0.00235,0.4072,,
+2026-08-03T12:41:33,sendiri Adam,"LR lr=0.1, n_iter=2000, optimizer=adam",0.84373,0.00386,0.4523,,
+2026-08-03T12:42:06,sendiri Pegasos lambda=1e-05 epochs=10,"lambda=1e-05, epochs=10",0.80544,0.02465,0.3952,,C setara ~4.34
+2026-08-03T12:42:11,sendiri Pegasos lambda=1e-05 epochs=20,"lambda=1e-05, epochs=20",0.80807,0.01897,0.4368,,C setara ~4.34
+2026-08-03T12:42:14,sendiri Pegasos lambda=0.0001 epochs=10,"lambda=0.0001, epochs=10",0.82922,0.01104,0.4540,,C setara ~0.434
+2026-08-03T12:42:18,sendiri Pegasos lambda=0.0001 epochs=20,"lambda=0.0001, epochs=20",0.83747,0.00621,0.4793,,C setara ~0.434
+2026-08-03T12:42:21,sendiri Pegasos lambda=0.001 epochs=10,"lambda=0.001, epochs=10",0.84238,0.00488,0.4096,,C setara ~0.0434
+2026-08-03T12:42:25,sendiri Pegasos lambda=0.001 epochs=20,"lambda=0.001, epochs=20",0.84261,0.00301,0.4669,,C setara ~0.0434
+2026-08-03T12:42:29,sendiri Pegasos lambda=0.01 epochs=10,"lambda=0.01, epochs=10",0.84259,0.00317,0.4080,,C setara ~0.00434
+2026-08-03T12:42:33,sendiri Pegasos lambda=0.01 epochs=20,"lambda=0.01, epochs=20",0.84246,0.00374,0.4216,,C setara ~0.00434
+2026-08-03T12:42:38,sendiri Pegasos lambda=0.1 epochs=10,"lambda=0.1, epochs=10",0.83810,0.00373,0.4497,,C setara ~0.000434
+2026-08-03T12:42:44,sendiri Pegasos lambda=0.1 epochs=20,"lambda=0.1, epochs=20",0.83790,0.00373,0.4497,,C setara ~0.000434
+2026-08-03T12:42:51,sklearn Decision Tree sklearn,pembanding,0.87385,0.00461,0.4588,,
+2026-08-03T12:42:52,sklearn Logistic Regression sklearn,pembanding,0.84363,0.00379,0.4528,,
+2026-08-03T12:42:52,sklearn SVM linear sklearn,pembanding,0.84373,0.00246,0.4661,,
+2026-08-03T12:52:59,CART,"max_depth=None, min_samples_leaf=10",0.85630,0.00316,0.4737,,tahap1_leaf
+2026-08-03T12:53:02,CART,"max_depth=None, min_samples_leaf=20",0.86686,0.00630,0.4583,,tahap1_leaf
+2026-08-03T12:53:03,CART,"max_depth=None, min_samples_leaf=30",0.86836,0.00214,0.4621,,tahap1_leaf
+2026-08-03T12:53:05,CART,"max_depth=None, min_samples_leaf=40",0.87277,0.00238,0.4593,,tahap1_leaf
+2026-08-03T12:53:07,CART,"max_depth=None, min_samples_leaf=50",0.87288,0.00248,0.4311,,tahap1_leaf
+2026-08-03T12:53:08,CART,"max_depth=None, min_samples_leaf=60",0.87230,0.00296,0.4129,,tahap1_leaf
+2026-08-03T12:53:09,CART,"max_depth=None, min_samples_leaf=80",0.87023,0.00237,0.4296,,tahap1_leaf
+2026-08-03T12:53:10,CART,"max_depth=None, min_samples_leaf=100",0.86878,0.00410,0.4296,,tahap1_leaf
+2026-08-03T12:53:11,CART,"max_depth=None, min_samples_leaf=150",0.86401,0.00511,0.4800,,tahap1_leaf
+2026-08-03T12:53:11,CART,"max_depth=None, min_samples_leaf=200",0.86247,0.00419,0.4276,,tahap1_leaf
+2026-08-03T12:53:12,CART,"min_samples_leaf=50, max_bins=8",0.85765,0.00608,0.4299,,tahap2_bins
+2026-08-03T12:53:14,CART,"min_samples_leaf=50, max_bins=16",0.86237,0.00609,0.4132,,tahap2_bins
+2026-08-03T12:53:15,CART,"min_samples_leaf=50, max_bins=32",0.86661,0.00535,0.4484,,tahap2_bins
+2026-08-03T12:53:17,CART,"min_samples_leaf=50, max_bins=64",0.87288,0.00248,0.4311,,tahap2_bins
+2026-08-03T12:53:19,CART,"min_samples_leaf=50, max_bins=128",0.87235,0.00329,0.4257,,tahap2_bins
+2026-08-03T12:53:20,CART,"min_samples_leaf=50, max_bins=255",0.87110,0.00452,0.4618,,tahap2_bins
+2026-08-03T12:53:21,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=0",0.87288,0.00248,0.4311,,tahap3_mid
+2026-08-03T12:53:23,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=1e-06",0.87288,0.00248,0.4311,,tahap3_mid
+2026-08-03T12:53:24,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=1e-05",0.87288,0.00248,0.4311,,tahap3_mid
+2026-08-03T12:53:26,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=0.0001",0.87288,0.00248,0.4311,,tahap3_mid
+2026-08-03T12:53:27,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=0.001",0.87309,0.00276,0.4313,,tahap3_mid
+2026-08-03T12:54:11,LogReg,"lr=0.5, n_iter=2000, class_weight=balanced",0.84404,0.00251,0.7360,,tahap5_linear
+2026-08-03T12:54:14,SVM,"lambda=0.001, epochs=20",0.84261,0.00301,0.4669,,tahap5_linear
+2026-08-03T13:07:00,CART,"max_depth=None, min_samples_leaf=10",0.85630,0.00316,0.4737,,tahap1_leaf
+2026-08-03T13:07:02,CART,"max_depth=None, min_samples_leaf=20",0.86686,0.00630,0.4583,,tahap1_leaf
+2026-08-03T13:07:05,CART,"max_depth=None, min_samples_leaf=30",0.86836,0.00214,0.4621,,tahap1_leaf
+2026-08-03T13:07:07,CART,"max_depth=None, min_samples_leaf=40",0.87277,0.00238,0.4593,,tahap1_leaf
+2026-08-03T13:07:08,CART,"max_depth=None, min_samples_leaf=50",0.87288,0.00248,0.4311,,tahap1_leaf
+2026-08-03T13:07:10,CART,"max_depth=None, min_samples_leaf=60",0.87230,0.00296,0.4129,,tahap1_leaf
+2026-08-03T13:07:11,CART,"max_depth=None, min_samples_leaf=80",0.87023,0.00237,0.4296,,tahap1_leaf
+2026-08-03T13:07:12,CART,"max_depth=None, min_samples_leaf=100",0.86878,0.00410,0.4296,,tahap1_leaf
+2026-08-03T13:07:13,CART,"max_depth=None, min_samples_leaf=150",0.86401,0.00511,0.4800,,tahap1_leaf
+2026-08-03T13:07:14,CART,"max_depth=None, min_samples_leaf=200",0.86247,0.00419,0.4276,,tahap1_leaf
+2026-08-03T13:07:15,CART,"min_samples_leaf=50, max_bins=8",0.85765,0.00608,0.4299,,tahap2_bins
+2026-08-03T13:07:17,CART,"min_samples_leaf=50, max_bins=16",0.86237,0.00609,0.4132,,tahap2_bins
+2026-08-03T13:07:18,CART,"min_samples_leaf=50, max_bins=32",0.86661,0.00535,0.4484,,tahap2_bins
+2026-08-03T13:07:20,CART,"min_samples_leaf=50, max_bins=64",0.87288,0.00248,0.4311,,tahap2_bins
+2026-08-03T13:07:21,CART,"min_samples_leaf=50, max_bins=128",0.87235,0.00329,0.4257,,tahap2_bins
+2026-08-03T13:07:23,CART,"min_samples_leaf=50, max_bins=255",0.87110,0.00452,0.4618,,tahap2_bins
+2026-08-03T13:07:25,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=0",0.87288,0.00248,0.4311,,tahap3_mid
+2026-08-03T13:07:26,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=1e-06",0.87288,0.00248,0.4311,,tahap3_mid
+2026-08-03T13:07:27,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=1e-05",0.87288,0.00248,0.4311,,tahap3_mid
+2026-08-03T13:07:29,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=0.0001",0.87288,0.00248,0.4311,,tahap3_mid
+2026-08-03T13:07:30,CART,"min_samples_leaf=50, max_bins=64, min_impurity_decrease=0.001",0.87309,0.00276,0.4313,,tahap3_mid
+2026-08-03T13:07:37,CART repeated 5x5,"max_depth=None, min_samples_leaf=50, max_bins=64, min_impurity_decrease=0.001",0.87049,0.00189,0.4465,,tahap4_repeated
+2026-08-03T13:07:44,CART repeated 5x5,"max_depth=None, min_samples_leaf=40",0.87062,0.00160,0.4635,,tahap4_repeated
+2026-08-03T13:07:51,CART repeated 5x5,"max_depth=None, min_samples_leaf=50",0.87043,0.00183,0.4479,,tahap4_repeated
+2026-08-03T13:07:57,CART repeated 5x5,"max_depth=None, min_samples_leaf=60",0.86984,0.00137,0.4647,,tahap4_repeated
+2026-08-03T13:08:04,CART repeated 5x5,"max_depth=None, min_samples_leaf=50, max_bins=128",0.87073,0.00175,0.4733,,tahap4_repeated
+2026-08-03T13:08:07,CART repeated 5x5,"max_depth=6, min_samples_leaf=50",0.86601,0.00114,0.4603,,tahap4_repeated
+2026-08-03T13:08:10,CART repeated 5x5,"max_depth=8, min_samples_leaf=50",0.87051,0.00086,0.4182,,tahap4_repeated
+2026-08-03T13:08:14,CART repeated 5x5,"max_depth=10, min_samples_leaf=50",0.87000,0.00069,0.4649,,tahap4_repeated
+2026-08-03T13:08:20,CART repeated 5x5,"max_depth=12, min_samples_leaf=50",0.87060,0.00134,0.4667,,tahap4_repeated
+2026-08-03T13:08:49,LogReg,"lr=0.5, n_iter=2000, class_weight=balanced",0.84404,0.00251,0.7360,,tahap5_linear
+2026-08-03T13:08:53,SVM,"lambda=0.001, epochs=20",0.84261,0.00301,0.4669,,tahap5_linear
+2026-08-08T15:18:46,SUBMIT CART,"max_depth=None, min_samples_leaf=50, max_bins=128",0.87235,0.00329,0.4733,0.86858,"submission.csv, CV pada threshold 0,4733 = 0,86917"
+2026-08-08T15:18:46,SUBMIT LogReg,"lr=0.5, n_iter=2000, class_weight=balanced",0.84404,0.00251,0.7360,0.83859,submission_logreg.csv
+2026-08-08T15:18:46,SUBMIT SVM,"lambda=0.001, epochs=20",0.84261,0.00301,0.4669,0.83557,submission_svm.csv

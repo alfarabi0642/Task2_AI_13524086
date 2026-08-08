@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "model": "tree",
+  "params": {
+    "max_depth": null,
+    "min_samples_leaf": 50,
+    "max_bins": 128
+  },
+  "threshold": 0.47331486611265,
+  "selection": {
+    "method": "5x5 repeated stratified cross validation",
+    "seeds": [
+      42,
+      7,
+      123,
+      2024,
+      31
+    ],
+    "cv_mean": 0.8707263949847388,
+    "cv_std_between_seeds": 0.0017525563335255166,
+    "cv_min": 0.867627067275716,
+    "cv_max": 0.8723541759238603,
+    "cv_mean_per_seed": [
+      0.8723541759238603,
+      0.871338635126461,
+      0.8700702942876759,
+      0.8722418023099804,
+      0.867627067275716
+    ]
+  }
+}

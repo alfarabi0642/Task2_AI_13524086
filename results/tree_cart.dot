@@ -1,0 +1,20 @@
+digraph Tree {
+  node [shape=box, style="filled", fontname="Helvetica"];
+  0 [label="previous_loan_defaults_on_file=Yes\n<= 0\ngini turun 0.1020\nn = 28800\np(1) = 0.222", fillcolor="#4c78a87f"];
+  0 -> 1 [label="ya"];
+  1 [label="loan_percent_income\n<= 0.24\ngini turun 0.0876\nn = 14171\np(1) = 0.452", fillcolor="#4c78a8c8"];
+  1 -> 3 [label="ya"];
+  3 [label="loan_int_rate\n<= 13.99\ngini turun 0.0906\nn = 11328\np(1) = 0.347", fillcolor="#4c78a8a6"];
+  3 -> 31 [label="ya"];
+  31 [label="p(1) = 0.230\nn = 8704", fillcolor="#4c78a881"];
+  3 -> 32 [label="tidak"];
+  32 [label="p(1) = 0.734\nn = 2624", fillcolor="#f585188c"];
+  1 -> 4 [label="tidak"];
+  4 [label="person_home_ownership=RENT\n<= 0\ngini turun 0.0993\nn = 2843\np(1) = 0.870", fillcolor="#f5851861"];
+  4 -> 5 [label="ya"];
+  5 [label="p(1) = 0.452\nn = 629", fillcolor="#4c78a8c8"];
+  4 -> 6 [label="tidak"];
+  6 [label="p(1) = 0.988\nn = 2214", fillcolor="#f585183b"];
+  0 -> 2 [label="tidak"];
+  2 [label="p(1) = 0.000\nn = 14629", fillcolor="#4c78a837"];
+}

@@ -1,0 +1,19 @@
+algoritma,seed,h_awal,h_akhir,h_rujukan,rasio_rujukan,feasible,iterasi,durasi,sideways_used,n_restart,iters_per_restart,accepted,stuck_count,T0,pop_size,n_generations,studi,kontrol,variasi
+Genetic Algorithm,0,-1965233.8,-287314.2,-1420.2,0.0049430205677269,False,500,2.3216641999897547,,,,,,,100,500,populasi dikunci,pop_size=100,max_generation=500
+Genetic Algorithm,1,-1965337.4000000001,-461201.9,-1420.2,0.003079345510068367,False,500,1.9839361000049394,,,,,,,100,500,populasi dikunci,pop_size=100,max_generation=500
+Genetic Algorithm,2,-1853418.4000000001,-262419.25,-1420.2,0.005411950533354547,False,500,2.145558100004564,,,,,,,100,500,populasi dikunci,pop_size=100,max_generation=500
+Genetic Algorithm,0,-1965233.8,-100838.70000000001,-1420.2,0.014083878510928838,False,1000,4.326835600004415,,,,,,,100,1000,populasi dikunci,pop_size=100,max_generation=1000
+Genetic Algorithm,1,-1965337.4000000001,-237452.40000000002,-1420.2,0.005980988189632953,False,1000,4.058872200010228,,,,,,,100,1000,populasi dikunci,pop_size=100,max_generation=1000
+Genetic Algorithm,2,-1853418.4000000001,-212688.15000000002,-1420.2,0.006677381885168496,False,1000,4.407489999997779,,,,,,,100,1000,populasi dikunci,pop_size=100,max_generation=1000
+Genetic Algorithm,0,-1965233.8,-1385.75,-1420.2,1.024860184015876,True,2000,8.874969199998304,,,,,,,100,2000,populasi dikunci,pop_size=100,max_generation=2000
+Genetic Algorithm,1,-1965337.4000000001,-1293.35,-1420.2,1.0980786330073067,True,2000,9.18192459999409,,,,,,,100,2000,populasi dikunci,pop_size=100,max_generation=2000
+Genetic Algorithm,2,-1853418.4000000001,-113213.05,-1420.2,0.012544490233237246,False,2000,9.387291500010178,,,,,,,100,2000,populasi dikunci,pop_size=100,max_generation=2000
+Genetic Algorithm,0,-2014912.8,-187859.0,-1420.2,0.007559925263096259,False,2000,4.494034199989983,,,,,,,50,2000,generasi dikunci,max_generation=2000,pop_size=50
+Genetic Algorithm,1,-1965337.4000000001,-13753.2,-1420.2,0.1032632405549254,False,2000,4.917773900000611,,,,,,,50,2000,generasi dikunci,max_generation=2000,pop_size=50
+Genetic Algorithm,2,-1853418.4000000001,-200152.6,-1420.2,0.007095586067830246,False,2000,5.140721499992651,,,,,,,50,2000,generasi dikunci,max_generation=2000,pop_size=50
+Genetic Algorithm,0,-1965233.8,-1385.75,-1420.2,1.024860184015876,True,2000,10.455679499995313,,,,,,,100,2000,generasi dikunci,max_generation=2000,pop_size=100
+Genetic Algorithm,1,-1965337.4000000001,-1293.35,-1420.2,1.0980786330073067,True,2000,9.658094099999289,,,,,,,100,2000,generasi dikunci,max_generation=2000,pop_size=100
+Genetic Algorithm,2,-1853418.4000000001,-113213.05,-1420.2,0.012544490233237246,False,2000,9.157247199997073,,,,,,,100,2000,generasi dikunci,max_generation=2000,pop_size=100
+Genetic Algorithm,0,-1878424.7500000002,-138076.55000000002,-1420.2,0.010285598821812972,False,2000,39.123070900008315,,,,,,,300,2000,generasi dikunci,max_generation=2000,pop_size=300
+Genetic Algorithm,1,-1965337.4000000001,-75925.05000000002,-1420.2,0.018705288965894653,False,2000,38.2960008999944,,,,,,,300,2000,generasi dikunci,max_generation=2000,pop_size=300
+Genetic Algorithm,2,-1841211.1,-113172.8,-1420.2,0.012548951691572533,False,2000,36.31371210000361,,,,,,,300,2000,generasi dikunci,max_generation=2000,pop_size=300
